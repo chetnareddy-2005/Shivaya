@@ -1,0 +1,198 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at bottom, #000010, #000);
+  font-family: "Poppins", sans-serif;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* COVER SECTION */
+.cover {
+  background: url("shivaadance.jpg") no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.55);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.title {
+  font-size: 4em;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.4em;
+  max-width: 700px;
+  line-height: 1.5;
+}
+
+.scroll-down {
+  margin-top: 30px;
+  font-size: 1.2em;
+  color: #ffd700;
+  animation: bounce 2s infinite;
+  text-decoration: none;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* NATARAJA SECTION */
+.nataraja-section {
+  position: relative;
+  height: 120vh;
+  background: radial-gradient(circle at bottom, #000010, #000);
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Stars - appear only in second section */
+.stars {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: twinkle 3s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Floating Sanskrit */
+.sanskrit {
+  position: absolute;
+  bottom: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 24px;
+  opacity: 0.15;
+  letter-spacing: 2px;
+  animation: floatText 10s ease-in-out infinite;
+  z-index: 2;
+}
+
+@keyframes floatText {
+  0%, 100% { transform: translate(-50%, 0); opacity: 0.1; }
+  50% { transform: translate(-50%, -20px); opacity: 0.3; }
+}
+
+/* Image and Dots */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.image-container {
+  position: relative;
+  width: 550px;
+  height: 780px;
+  animation: auraPulse 10s infinite ease-in-out;
+}
+
+@keyframes auraPulse {
+  0%, 100% { filter: drop-shadow(0 0 15px rgba(255, 200, 100, 0.3)); }
+  50% { filter: drop-shadow(0 0 35px rgba(255, 180, 50, 0.6)); }
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  background: rgba(25, 25, 25, 0.95);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform: translate(-50%, -170%);
+  min-width: 160px;
+  text-align: center;
+  z-index: 10;
+}
+
+.tooltip::before {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  width: 2px;
+  height: 10px;
+  background: rgb(0, 0, 0);
+  transform: translateX(-50%);
+  opacity: 0.8;
+}
+.tooltip strong {
+  color: #151309;
+  text-shadow: 0 0 5px #171103;
+}
+.dot:hover .tooltip {
+  opacity: 1;
+  transform: translate(-50%, -190%);
+}
+
+/* Dots */
+.dot {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  z-index: 5;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 8px currentColor;
+}
+
+.dot:hover {
+  transform: scale(1.3);
+  box-shadow: 0 0 15px currentColor;
+}
+
+/* Dot Positions */
+.dot.dot1 { top: 17%; left: 49%; background: #ff3b3b; }
+.dot.dot2 { top: 23%; left: 57%; background: #ffd93b; }
+.dot.dot3 { top: 30%; left: 52%; background: #6beeff; }
+.dot.dot4 { top: 35%; left: 65%; background: #9b59b6; }
+.dot.dot5 { top: 39%; left: 25%; background: #ff8c00; }
+.dot.dot6 { top: 40%; left: 77%; background: #ff5ebc; }
+.dot.dot7 { top: 42%; left: 30%; background: #00ff99; }
+.dot.dot8 { top: 50%; left: 32%; background: #00bfff; }
+.dot.dot10 { top: 73%; left: 53%; background: #f39c12; }
+.dot.dot11 { top: 78%; left: 40%; background: #2ecc71; }
+.dot.dot12 { top: 27%; left: 47%; background: #8e44ad; }
+.dot.dot9 { top: 65%; left: 27%; background: #148b98; }
+.dot.dot13 { top: 65%; left: 47%; background: #49ae1e; }
